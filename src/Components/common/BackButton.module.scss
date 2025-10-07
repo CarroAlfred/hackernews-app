@@ -1,0 +1,17 @@
+@import "@/styles/variables";
+
+.goBack {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  display: inline-block;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 4px;
+  color: $text-color;
+
+  &:hover {
+    border: 1px solid;
+    text-decoration: none;
+  }
+}
